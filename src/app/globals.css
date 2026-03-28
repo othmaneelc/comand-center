@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cyan-primary: #00C2FF;
+  --color-brand-gold: #C9A84C;
+  --color-brand-green: #4ADE80;
+  --color-brand-red: #F87171;
+  --color-brand-yellow: #FACC15;
+
+  --color-background: #080C14;
+  --color-surface: #0F1724;
+  --color-card: #141F33;
+  --color-brand-border: rgba(0, 194, 255, 0.15);
+
+  --color-content-primary: #F0F4FF;
+  --color-content-muted: rgba(240, 244, 255, 0.45);
+
+  --font-heading: var(--font-space), "sans-serif";
+  --font-body: var(--font-inter), "sans-serif";
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-content-primary);
+  font-family: var(--font-body);
+}
+
+/* Override base borders */
+* {
+  border-color: var(--color-brand-border);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Glass effect utility */
+@layer utilities {
+  .glass-panel {
+    background-color: rgba(15, 23, 36, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--color-brand-border);
+  }
+}
